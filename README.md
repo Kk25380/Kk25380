@@ -9,6 +9,7 @@
 - [PR #4711](https://github.com/Tencent/tdesign-miniprogram/pull/4711)：Icon 指定 size 后首帧字号跳变，[issue #4706](https://github.com/Tencent/tdesign-miniprogram/issues/4706) 已关闭。
 - [PR #4713](https://github.com/Tencent/tdesign-miniprogram/pull/4713)：TabBar 四个标签首帧内边距跳变，[issue #4707](https://github.com/Tencent/tdesign-miniprogram/issues/4707) 已关闭。按 review 意见把 crowded 同步并进 `updateChildren()`；维护者 APPROVED 之后自己补了子项移除时的边界修复。
 - [PR #4745](https://github.com/Tencent/tdesign-miniprogram/pull/4745)：PullDownRefresh 在测量位置 `top` 为 `undefined` 时回退 `distanceTop`，避免 `max-height` 计算失效；[issue #4744](https://github.com/Tencent/tdesign-miniprogram/issues/4744) 已关闭，维护者 APPROVED 后合并。
+- [PR #4748](https://github.com/Tencent/tdesign-miniprogram/pull/4748)：Toast `--td-toast-max-width` 大于 375rpx 时 `max-width` 不生效；根因是 `left: 50%` 压缩 fixed 根节点可用宽度，根节点补 `margin-right: -50vw` 把宽度补回，内容和文本节点保留收缩约束，miniprogram 与 uniapp 两边样式同步；[issue #3813](https://github.com/Tencent/tdesign-miniprogram/issues/3813) 已关闭，维护者 APPROVED 后合并。
 
 待续.....
 
