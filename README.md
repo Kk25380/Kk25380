@@ -4,7 +4,7 @@
 
 ## 我的贡献：
 
-腾讯 [TDesign MiniProgram](https://github.com/Tencent/tdesign-miniprogram)，随 [1.18.0](https://github.com/Tencent/tdesign-miniprogram/releases/tag/tdesign-miniprogram%401.18.0) 正式发布，npm `latest` 现在就是 1.18.0。
+腾讯 [TDesign MiniProgram](https://github.com/Tencent/tdesign-miniprogram)，随 [1.18.1](https://github.com/Tencent/tdesign-miniprogram/releases/tag/tdesign-miniprogram%401.18.1) 正式发布，npm `latest` 现在就是 1.18.1。
 
 - [PR #4711](https://github.com/Tencent/tdesign-miniprogram/pull/4711)：Icon 指定 size 后首帧字号跳变，[issue #4706](https://github.com/Tencent/tdesign-miniprogram/issues/4706) 已关闭。
 - [PR #4713](https://github.com/Tencent/tdesign-miniprogram/pull/4713)：TabBar 四个标签首帧内边距跳变，[issue #4707](https://github.com/Tencent/tdesign-miniprogram/issues/4707) 已关闭。按 review 意见把 crowded 同步并进 `updateChildren()`；维护者 APPROVED 之后自己补了子项移除时的边界修复。
@@ -33,7 +33,7 @@
 
 ![ai-memlint stars](https://img.shields.io/github/stars/Kk25380/ai-memlint?style=flat-square&color=3b5bfd)
 
-![TDesign 1.18.0](https://img.shields.io/badge/TDesign-1.18.0-3b5bfd?style=flat-square)
+![TDesign 1.18.1](https://img.shields.io/badge/TDesign-1.18.1-3b5bfd?style=flat-square)
 
 ![node 18+](https://img.shields.io/badge/node-18%2B-3b5bfd?style=flat-square)
 
